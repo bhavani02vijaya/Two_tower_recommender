@@ -1,0 +1,46 @@
+epoch  1  loss 0.3847  recall@10 0.0388  mrr@10 0.3279  ndcg@10 0.1966  train_recall@10 0.0618  gap 0.0230  (7s)
+epoch  2  loss 0.3205  recall@10 0.0424  mrr@10 0.3495  ndcg@10 0.1984  train_recall@10 0.0743  gap 0.0319  (6s)
+epoch  3  loss 0.2921  recall@10 0.0427  mrr@10 0.3420  ndcg@10 0.1910  train_recall@10 0.0809  gap 0.0381  (6s)
+epoch  4  loss 0.2734  recall@10 0.0440  mrr@10 0.3246  ndcg@10 0.1936  train_recall@10 0.0866  gap 0.0426  (6s)
+epoch  5  loss 0.2602  recall@10 0.0437  mrr@10 0.3261  ndcg@10 0.1918  train_recall@10 0.0879  gap 0.0442  (6s)
+epoch  6  loss 0.2515  recall@10 0.0396  mrr@10 0.3276  ndcg@10 0.1797  train_recall@10 0.0912  gap 0.0516  (7s)
+epoch  7  loss 0.2460  recall@10 0.0393  mrr@10 0.3132  ndcg@10 0.1748  train_recall@10 0.0928  gap 0.0535  (6s)
+epoch  8  loss 0.2400  recall@10 0.0403  mrr@10 0.3398  ndcg@10 0.1928  train_recall@10 0.0946  gap 0.0543  (6s)
+epoch  9  loss 0.2364  recall@10 0.0397  mrr@10 0.3293  ndcg@10 0.1865  train_recall@10 0.0922  gap 0.0525  (6s)
+epoch 10  loss 0.2331  recall@10 0.0379  mrr@10 0.3255  ndcg@10 0.1782  train_recall@10 0.0943  gap 0.0564  (6s)
+epoch 11  loss 0.2308  recall@10 0.0377  mrr@10 0.3225  ndcg@10 0.1787  train_recall@10 0.0953  gap 0.0576  (6s)
+epoch 12  loss 0.2272  recall@10 0.0400  mrr@10 0.3053  ndcg@10 0.1692  train_recall@10 0.0962  gap 0.0562  (6s)
+epoch 13  loss 0.2252  recall@10 0.0384  mrr@10 0.2965  ndcg@10 0.1725  train_recall@10 0.0976  gap 0.0593  (6s)
+epoch 14  loss 0.2243  recall@10 0.0404  mrr@10 0.3178  ndcg@10 0.1795  train_recall@10 0.0999  gap 0.0594  (6s)
+epoch 15  loss 0.2222  recall@10 0.0390  mrr@10 0.3104  ndcg@10 0.1764  train_recall@10 0.0993  gap 0.0602  (7s)
+epoch 16  loss 0.2203  recall@10 0.0419  mrr@10 0.3313  ndcg@10 0.1826  train_recall@10 0.1022  gap 0.0603  (6s)
+epoch 17  loss 0.2189  recall@10 0.0393  mrr@10 0.2976  ndcg@10 0.1772  train_recall@10 0.1018  gap 0.0625  (6s)
+epoch 18  loss 0.2165  recall@10 0.0359  mrr@10 0.2961  ndcg@10 0.1715  train_recall@10 0.1029  gap 0.0671  (6s)
+epoch 19  loss 0.2151  recall@10 0.0397  mrr@10 0.3206  ndcg@10 0.1796  train_recall@10 0.1035  gap 0.0638  (6s)
+epoch 20  loss 0.2148  recall@10 0.0437  mrr@10 0.3348  ndcg@10 0.1933  train_recall@10 0.1030  gap 0.0593  (6s)
+best epoch 4: recall@10 0.0440  mrr@10 0.3246  ndcg@10 0.1936
+saved artifacts/two_tower_bpr_temporal_uniform_mean.pt
+
+recall@10 by test-user group per epoch
+warm users 1125  cold users 660
+epoch   warm    cold    all
+    1  0.0401  0.0364  0.0388
+    2  0.0485  0.0320  0.0424
+    3  0.0512  0.0283  0.0427
+    4  0.0508  0.0323  0.0440
+    5  0.0519  0.0298  0.0437
+    6  0.0494  0.0228  0.0396
+    7  0.0508  0.0197  0.0393
+    8  0.0469  0.0292  0.0403
+    9  0.0474  0.0267  0.0397
+   10  0.0463  0.0235  0.0379
+   11  0.0465  0.0228  0.0377
+   12  0.0528  0.0182  0.0400
+   13  0.0482  0.0217  0.0384
+   14  0.0496  0.0248  0.0404
+   15  0.0489  0.0222  0.0390
+   16  0.0521  0.0244  0.0419
+   17  0.0475  0.0253  0.0393
+   18  0.0424  0.0248  0.0359
+   19  0.0469  0.0274  0.0397
+   20  0.0513  0.0308  0.0437

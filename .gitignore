@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+# data (download separately; see data.py for expected path)
+data/
+
+# training outputs
+artifacts/
+*.pt
+*.index
+
+.env
+.DS_Store
+.idea/
+.vscode/

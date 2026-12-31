@@ -1,0 +1,18 @@
+benchmark 2026-09-15 07:20  Darwin Apple M3  python 3.13.9
+server http://localhost:8000  checkpoint artifacts/two_tower_bpr_temporal_uniform_gru_hd0.3.pt
+index: 3533 items, dim 128, IndexFlatIP (exact)
+20 warm-up + 200 timed GET /recommend/<user_id> per user type, full HTTP round trip via requests
+
+user     id   median      p95      p99      min      max   (ms)
+warm    654     1.46     1.60     1.71     1.29     1.83
+cold      1     1.46     1.57     1.67     1.31     1.79
+
+benchmark 2026-09-15 07:20  Darwin Apple M3  python 3.13.9
+server http://localhost:8000  checkpoint artifacts/two_tower_bpr_temporal_uniform_gru_hd0.3.pt
+index: 3533 items, dim 128, IndexFlatIP (exact)
+20 warm-up + 200 timed GET /recommend/<user_id> per user type, full HTTP round trip via requests
+
+user     id   median      p95      p99      min      max   (ms)
+warm    654     1.46     1.59     1.68     1.33     1.86
+cold      1     1.47     1.60     1.67     1.35     1.69
+

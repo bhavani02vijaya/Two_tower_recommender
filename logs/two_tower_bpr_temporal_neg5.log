@@ -1,0 +1,26 @@
+epoch  1  loss 0.6828  recall@10 0.0339  mrr@10 0.3146  ndcg@10 0.1877  train_recall@10 0.0439  gap 0.0100  (6s)
+epoch  2  loss 0.6564  recall@10 0.0328  mrr@10 0.2968  ndcg@10 0.1615  train_recall@10 0.0477  gap 0.0149  (5s)
+epoch  3  loss 0.5816  recall@10 0.0245  mrr@10 0.2179  ndcg@10 0.1166  train_recall@10 0.0499  gap 0.0255  (5s)
+[overfitting warning] epoch 3: test recall falling while train recall rising
+epoch  4  loss 0.5243  recall@10 0.0231  mrr@10 0.2031  ndcg@10 0.1063  train_recall@10 0.0538  gap 0.0307  (5s)
+[overfitting warning] epoch 4: test recall falling while train recall rising
+epoch  5  loss 0.4937  recall@10 0.0253  mrr@10 0.2031  ndcg@10 0.1089  train_recall@10 0.0596  gap 0.0343  (5s)
+epoch  6  loss 0.4749  recall@10 0.0243  mrr@10 0.2047  ndcg@10 0.1100  train_recall@10 0.0633  gap 0.0390  (5s)
+epoch  7  loss 0.4624  recall@10 0.0230  mrr@10 0.1986  ndcg@10 0.1039  train_recall@10 0.0635  gap 0.0405  (5s)
+[overfitting warning] epoch 7: test recall falling while train recall rising
+epoch  8  loss 0.4545  recall@10 0.0218  mrr@10 0.1854  ndcg@10 0.0961  train_recall@10 0.0628  gap 0.0410  (5s)
+epoch  9  loss 0.4473  recall@10 0.0236  mrr@10 0.2113  ndcg@10 0.1106  train_recall@10 0.0703  gap 0.0467  (5s)
+epoch 10  loss 0.4418  recall@10 0.0241  mrr@10 0.1895  ndcg@10 0.0998  train_recall@10 0.0701  gap 0.0460  (5s)
+epoch 11  loss 0.4376  recall@10 0.0248  mrr@10 0.2032  ndcg@10 0.1090  train_recall@10 0.0763  gap 0.0515  (5s)
+epoch 12  loss 0.4328  recall@10 0.0233  mrr@10 0.2005  ndcg@10 0.1049  train_recall@10 0.0742  gap 0.0509  (5s)
+epoch 13  loss 0.4291  recall@10 0.0270  mrr@10 0.2239  ndcg@10 0.1194  train_recall@10 0.0808  gap 0.0538  (5s)
+epoch 14  loss 0.4254  recall@10 0.0253  mrr@10 0.2273  ndcg@10 0.1190  train_recall@10 0.0819  gap 0.0566  (5s)
+epoch 15  loss 0.4220  recall@10 0.0274  mrr@10 0.2111  ndcg@10 0.1143  train_recall@10 0.0833  gap 0.0559  (6s)
+epoch 16  loss 0.4185  recall@10 0.0273  mrr@10 0.2254  ndcg@10 0.1185  train_recall@10 0.0845  gap 0.0571  (5s)
+epoch 17  loss 0.4160  recall@10 0.0252  mrr@10 0.2136  ndcg@10 0.1143  train_recall@10 0.0847  gap 0.0594  (5s)
+[overfitting warning] epoch 17: test recall falling while train recall rising
+epoch 18  loss 0.4134  recall@10 0.0230  mrr@10 0.2079  ndcg@10 0.1070  train_recall@10 0.0836  gap 0.0607  (5s)
+epoch 19  loss 0.4108  recall@10 0.0239  mrr@10 0.2132  ndcg@10 0.1129  train_recall@10 0.0875  gap 0.0636  (5s)
+epoch 20  loss 0.4085  recall@10 0.0246  mrr@10 0.2029  ndcg@10 0.1087  train_recall@10 0.0874  gap 0.0628  (5s)
+best epoch 1: recall@10 0.0339  mrr@10 0.3146  ndcg@10 0.1877
+saved artifacts/two_tower_bpr_temporal_neg5.pt
